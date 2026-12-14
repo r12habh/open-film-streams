@@ -1,8 +1,8 @@
 {
   "id": "org.openfilms.bunny.streams",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "name": "Open Film Streams",
-  "description": "Big Buck Bunny (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2014 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ \u2014 480p full film via W3C",
+  "description": "Blender Foundation \u2022 Big Buck Bunny, Sintel and Tears of Steel \u2022 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
   "resources": [
     "stream"
   ],
@@ -11,6 +11,8 @@
   ],
   "catalogs": [],
   "idPrefixes": [
-    "tt1254207"
+    "tt1254207",
+    "tt1727587",
+    "tt2285752"
   ]
 }

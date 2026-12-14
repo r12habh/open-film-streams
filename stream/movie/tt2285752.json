@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Open Film | 1280x534 | AVC",
+      "title": "Tears of Steel 2012 \u2022 1280\u00d7534 \u2022 H.264 / MP3\nBlender \u2022 \u00a9 Blender Foundation \u2022 mango.blender.org \u2022 CC BY 3.0",
+      "url": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov",
+      "behaviorHints": {
+        "filename": "Tears.of.Steel.2012.1280x534.WEB-DL.H264.MP3.mov"
+      }
+    }
+  ]
+}

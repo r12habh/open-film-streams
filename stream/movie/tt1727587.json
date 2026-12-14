@@ -1,0 +1,12 @@
+{
+  "streams": [
+    {
+      "name": "Open Film | 1920x818 | AVC",
+      "title": "Sintel 2010 \u2022 1920\u00d7818 \u2022 H.264 / AC3\nBlender \u2022 \u00a9 Blender Foundation \u2022 durian.blender.org \u2022 CC BY 3.0",
+      "url": "https://download.blender.org/durian/movies/Sintel.2010.1080p.mkv",
+      "behaviorHints": {
+        "filename": "Sintel.2010.1920x818.WEB-DL.H264.AC3.mkv"
+      }
+    }
+  ]
+}

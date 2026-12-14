@@ -1,11 +1,27 @@
 {
   "streams": [
     {
-      "name": "Full film with audio 480p",
-      "title": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.mp4\nFull film with audio\n(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2022 CC BY 3.0",
+      "name": "Open Film | 1080p | AVC",
+      "title": "Big Buck Bunny 2008 \u2022 1920\u00d71080 \u2022 H.264 / AAC\nInternet Archive \u2022 \u00a9 Blender Foundation \u2022 www.bigbuckbunny.org \u2022 CC BY 3.0",
+      "url": "https://archive.org/download/big_buck_bunny_1080p_stereo/big_buck_bunny_1080p_stereo.mp4",
+      "behaviorHints": {
+        "filename": "Big.Buck.Bunny.2008.1080p.WEB-DL.H264.AAC.mp4"
+      }
+    },
+    {
+      "name": "Open Film | 720p | AVC",
+      "title": "Big Buck Bunny 2008 \u2022 1280\u00d7720 \u2022 H.264 / AAC\nInternet Archive \u2022 \u00a9 Blender Foundation \u2022 www.bigbuckbunny.org \u2022 CC BY 3.0",
+      "url": "https://archive.org/download/big_buck_bunny_720p_stereo/big_buck_bunny_720p_stereo.mp4",
+      "behaviorHints": {
+        "filename": "Big.Buck.Bunny.2008.720p.WEB-DL.H264.AAC.mp4"
+      }
+    },
+    {
+      "name": "Open Film | 480p | AVC",
+      "title": "Big Buck Bunny 2008 \u2022 853\u00d7480 \u2022 H.264 / AAC\nW3C \u2022 \u00a9 Blender Foundation \u2022 www.bigbuckbunny.org \u2022 CC BY 3.0",
       "url": "https://media.w3.org/2010/05/bunny/movie.mp4",
       "behaviorHints": {
-        "filename": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.mp4"
+        "filename": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.AAC.mp4"
       }
     }
   ]
