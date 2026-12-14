@@ -1,27 +1,11 @@
 {
   "streams": [
     {
-      "name": "10 second silent sample 1080p",
-      "title": "Big.Buck.Bunny.2008.1080p.WEB-DL.H264.mp4\n10 second silent sample\n(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2022 CC BY 3.0",
-      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4",
-      "behaviorHints": {
-        "filename": "Big.Buck.Bunny.2008.1080p.WEB-DL.H264.mp4"
-      }
-    },
-    {
       "name": "Full film with audio 480p",
       "title": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.mp4\nFull film with audio\n(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2022 CC BY 3.0",
       "url": "https://media.w3.org/2010/05/bunny/movie.mp4",
       "behaviorHints": {
         "filename": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.mp4"
-      }
-    },
-    {
-      "name": "10 second silent sample 720p",
-      "title": "Big.Buck.Bunny.2008.720p.WEB-DL.H264.mp4\n10 second silent sample\n(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2022 CC BY 3.0",
-      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4",
-      "behaviorHints": {
-        "filename": "Big.Buck.Bunny.2008.720p.WEB-DL.H264.mp4"
       }
     }
   ]

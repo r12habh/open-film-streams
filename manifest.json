@@ -1,8 +1,8 @@
 {
   "id": "org.openfilms.bunny.streams",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "name": "Open Film Streams",
-  "description": "Big Buck Bunny (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2014 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ \u2014 480p full film via W3C, silent 10s HD clips via Test-Videos.co.uk",
+  "description": "Big Buck Bunny (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2014 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ \u2014 480p full film via W3C",
   "resources": [
     "stream"
   ],
