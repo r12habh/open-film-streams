@@ -1,27 +1,27 @@
 {
   "streams": [
     {
-      "name": "Open Film 1080p",
-      "title": "Big.Buck.Bunny.2008.1080p.WEB-DL.H264.AAC.m3u8\nBig Buck Bunny (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2014 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ \u2014 HLS encodes by Mux",
-      "url": "https://test-streams.mux.dev/x36xhzz/url_8/193039199_mp4_h264_aac_fhd_7.m3u8",
+      "name": "10 second silent sample 1080p",
+      "title": "Big.Buck.Bunny.2008.1080p.WEB-DL.H264.mp4\n10 second silent sample\n(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2022 CC BY 3.0",
+      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/1080/Big_Buck_Bunny_1080_10s_10MB.mp4",
       "behaviorHints": {
-        "filename": "Big.Buck.Bunny.2008.1080p.WEB-DL.H264.AAC.m3u8"
+        "filename": "Big.Buck.Bunny.2008.1080p.WEB-DL.H264.mp4"
       }
     },
     {
-      "name": "Open Film 480p",
-      "title": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.AAC.m3u8\nBig Buck Bunny (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2014 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ \u2014 HLS encodes by Mux",
-      "url": "https://test-streams.mux.dev/x36xhzz/url_6/193039199_mp4_h264_aac_hq_7.m3u8",
+      "name": "Full film with audio 480p",
+      "title": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.mp4\nFull film with audio\n(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2022 CC BY 3.0",
+      "url": "https://media.w3.org/2010/05/bunny/movie.mp4",
       "behaviorHints": {
-        "filename": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.AAC.m3u8"
+        "filename": "Big.Buck.Bunny.2008.480p.WEB-DL.H264.mp4"
       }
     },
     {
-      "name": "Open Film 720p",
-      "title": "Big.Buck.Bunny.2008.720p.WEB-DL.H264.AAC.m3u8\nBig Buck Bunny (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2014 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ \u2014 HLS encodes by Mux",
-      "url": "https://test-streams.mux.dev/x36xhzz/url_0/193039199_mp4_h264_aac_hd_7.m3u8",
+      "name": "10 second silent sample 720p",
+      "title": "Big.Buck.Bunny.2008.720p.WEB-DL.H264.mp4\n10 second silent sample\n(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org \u2022 CC BY 3.0",
+      "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_5MB.mp4",
       "behaviorHints": {
-        "filename": "Big.Buck.Bunny.2008.720p.WEB-DL.H264.AAC.m3u8"
+        "filename": "Big.Buck.Bunny.2008.720p.WEB-DL.H264.mp4"
       }
     }
   ]
